@@ -115971,7 +115971,8 @@ new PaymentRequest(&hellip;); // Allowed to use
    <li><p>Decrease <var>eventLoop</var>'s <span>termination nesting level</span> by 1.</p></li>
 
    <li><p>Set <var>oldDocument</var>'s <span>suspension time</span> to the <span>current high
-   resolution time</span> given <var>document</var>'s <span>relevant global object</span>.</p></li>
+   resolution time</span> given <var>oldDocument</var>'s <span>relevant global
+   object</span>.</p></li>
 
    <li><p>Set <var>oldDocument</var>'s <span>suspended timer handles</span> to the result of
    <span data-x="map get the keys">getting the keys</span> for the
