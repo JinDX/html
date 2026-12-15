@@ -125213,8 +125213,8 @@ import "https://example.com/foo/../module2.mjs";</code></pre>
 
      <li><p>For each <var>doc</var> of <var>docs</var>, <span>run the update intersection
      observations steps</span> for <var>doc</var>, passing in the <span>relative high resolution
-     time</span> given <var>now</var> and <var>doc</var>'s <span>relevant global object</span> as
-     the timestamp. <ref>INTERSECTIONOBSERVER</ref></p></li>
+     time</span> given <var>frameTimestamp</var> and <var>doc</var>'s <span>relevant global
+     object</span> as the timestamp. <ref>INTERSECTIONOBSERVER</ref></p></li>
 
      <li><p>For each <var>doc</var> of <var>docs</var>, <span>record rendering time</span> for
      <var>doc</var> given <var>unsafeStyleAndLayoutStartTime</var>.</p></li>
